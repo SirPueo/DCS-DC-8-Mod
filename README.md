@@ -39,7 +39,7 @@ Claude worked from Boeing's DC-8 airport planning manual, a United Airlines DC-8
 - 39 test missions on the free Caucasus map
 
 ## Install
-1. Download the mod from the [Releases page](../../releases). All three mod files are needed.
+1. Download the mod from the [Releases page](https://github.com/SirPueo/DCS-DC-8-Mod/releases). All three mod files are needed.
 
 | File | Holds | Size |
 | --- | --- | --- |
