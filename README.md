@@ -6,7 +6,7 @@ The DC-8 was Douglas's first jet airliner. It first flew in 1958, and 556 were b
 
 You place these aircraft in the Mission Editor like a KC-135. **They are AI only and can't be flown by players.**
 
-**Current version: 0.18.4**
+**Current version: 0.19.0**
 
 <img width="800" alt="DC-8-55 in the Canyon Western Airlines livery on approach" src="images/dc-8-55.jpg" />
 
@@ -39,24 +39,22 @@ Claude worked from Boeing's DC-8 airport planning manual, a United Airlines DC-8
 - 39 test missions on the free Caucasus map
 
 ## Install
-1. Download the mod from the [Releases page](https://github.com/SirPueo/DCS-DC-8-Mod/releases). All three mod files are needed.
+1. Download the mod from the [Releases page](https://github.com/SirPueo/DCS-DC-8-Mod/releases). Both mod files are needed.
 
 | File | Holds | Size |
 | --- | --- | --- |
-| `DC-8-55_AI_v0.18.4_mod_1of3.zip` | **Needed:** models and missions | 299 MB |
-| `DC-8-55_AI_v0.18.3_mod_2of3.zip` | **Needed:** textures, sounds and standard liveries | 326 MB |
-| `DC-8-55_AI_v0.18.3_mod_3of3.zip` | **Needed:** parked versions | 245 MB |
-| `DC-8-55_AI_v0.18.0_liveries_airlines.zip` | Optional: 14 airlines | 227 MB |
-| `DC-8-55_AI_v0.18.0_liveries_P-24A.zip` | Optional: 20 liveries for the P-24A | 181 MB |
-| `DC-8-55_AI_v0.18.0_liveries_other_aircraft.zip` | Optional: 31 military liveries | 174 MB |
-| `DC-8-55_AI_v0.18.1_liveries_Hawaiian_tankers.zip` | Optional: 4 Hawaiian tanker liveries | 19 MB |
+| `DC-8-55_AI_v0.19.0_mod_1of2.zip` | **Needed:** models and missions | 322 MB |
+| `DC-8-55_AI_v0.19.0_mod_2of2.zip` | **Needed:** textures, sounds and standard liveries | 327 MB |
+| `DC-8-55_AI_v0.19.0_liveries_airlines.zip` | Optional: 14 airlines | 227 MB |
+| `DC-8-55_AI_v0.19.0_liveries_P-24A.zip` | Optional: 20 liveries for the P-24A | 181 MB |
+| `DC-8-55_AI_v0.19.0_liveries_other_aircraft.zip` | Optional: 35 military liveries | 193 MB |
 
-2. Close DCS. If you have an older version, move out any liveries you added yourself, then delete its `DC-8-55` folder from `Mods\aircraft`. Do not copy over it.
+2. Close DCS. If you have an older version, move out any liveries you added yourself, then delete its `DC-8-55` folder from `Mods\aircraft`. Do not copy over it, and use the livery packs of the same version: older packs do not work on the parked versions.
 3. Extract the files into **C:\Users\Username\Saved Games\DCS**, in any order. The `Mods`, `Missions` and `Liveries` folders merge with the ones already there.
 4. Check that this file exists: **C:\Users\Username\Saved Games\DCS\Mods\aircraft\DC-8-55\entry.lua**
 5. Start DCS.
 
-The mod takes about 3.4 GB on disk, or 8.6 GB with all livery packs.
+The mod takes about 2.7 GB on disk, or 7.9 GB with all livery packs.
 
 ## Aircraft Overview
 Only the DC-8F-55 and the EC-24A are based on aircraft that existed.
@@ -207,9 +205,9 @@ The CFM56 gave the real DC-8 Super 70 series its power. Those were converted fro
 - **Engine covers:** all 14 types, with red covers and "Remove before flight" streamers
 - **Cargo door open:** the DC-8-55 with either engine
 
-Place these as static objects in the category Planes. They use the same liveries as the flying versions.
+Place these as static objects in the category Planes. They have the same liveries as the flying versions. A livery made by someone else needs a small text file before it shows on them; the readme inside the mod explains how.
 
-They also show up in the normal airplane list, but do not use them there. Their gear, flaps and doors are fixed as parked.
+They also show up in the normal airplane list, but do not use them there. They would fly with the covers on or the cargo door open.
 
 ### Damage
 Hits leave bullet holes and torn metal. The outer wings, engines, stabilizers, fin and AWACS dome can break off.
